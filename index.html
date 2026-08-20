@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>SA Business Coaches: Search &amp; LinkedIn Plan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --ink:#0e1a18; --paper:#f3f5f3; --panel:#ffffff; --panel-2:#eaeeeb; --line:#d3dbd6;
+    --muted:#5c6a65; --muted-2:#7d8a85; --accent:#0d7c66; --accent-d:#0a5f4e; --accent-w:#e2f0eb;
+    --amber:#b5721a; --amber-w:#f6ead6; --brick:#a8442f; --brick-w:#f4dfd8;
+    --text:#16211e; --text-2:#38443f;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+    --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:"SFMono-Regular","Berkeley Mono",ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;
+    --spine:42rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink:#0b1310; --paper:#0d1613; --panel:#131f1b; --panel-2:#182521; --line:#26332e;
+      --muted:#91a099; --muted-2:#74827c; --accent:#3fae95; --accent-d:#63c4ac; --accent-w:#142a24;
+      --amber:#d99a45; --amber-w:#2a2213; --brick:#d97a63; --brick-w:#2c1913;
+      --text:#e5ebe8; --text-2:#b8c4bf;
+    }
+  }
+  :root[data-theme="light"]{--ink:#0e1a18;--paper:#f3f5f3;--panel:#ffffff;--panel-2:#eaeeeb;--line:#d3dbd6;--muted:#5c6a65;--muted-2:#7d8a85;--accent:#0d7c66;--accent-d:#0a5f4e;--accent-w:#e2f0eb;--amber:#b5721a;--amber-w:#f6ead6;--brick:#a8442f;--brick-w:#f4dfd8;--text:#16211e;--text-2:#38443f;}
+  :root[data-theme="dark"]{--ink:#0b1310;--paper:#0d1613;--panel:#131f1b;--panel-2:#182521;--line:#26332e;--muted:#91a099;--muted-2:#74827c;--accent:#3fae95;--accent-d:#63c4ac;--accent-w:#142a24;--amber:#d99a45;--amber-w:#2a2213;--brick:#d97a63;--brick-w:#2c1913;--text:#e5ebe8;--text-2:#b8c4bf;}
+
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--text); font-family:var(--sans); font-size:17px; line-height:1.64; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+  ::selection { background:var(--accent); color:#fff; }
+  a { color:var(--accent-d); text-decoration:none; border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent); }
+  a:hover { border-bottom-color:var(--accent); }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+
+  .wrap { max-width:var(--spine); margin:0 auto; padding:0 clamp(1.15rem,5vw,1.6rem); }
+  .eyebrow { font-family:var(--mono); font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted); margin:0; }
+  h1,h2,h3 { font-family:var(--serif); font-weight:600; text-wrap:balance; line-height:1.14; letter-spacing:-0.01em; }
+  p { margin:0 0 1.1rem; }
+  strong { color:var(--text); font-weight:650; }
+
+  /* masthead */
+  .mast { background:radial-gradient(120% 90% at 88% -10%, color-mix(in srgb,var(--accent) 22%,transparent), transparent 60%), var(--ink); color:#eef4f1; border-bottom:1px solid rgba(255,255,255,.08); }
+  .mast .wrap { padding-top:clamp(2.8rem,7vw,4.4rem); padding-bottom:clamp(2.2rem,5vw,3rem); max-width:46rem; }
+  .mast .eyebrow { color:color-mix(in srgb,var(--accent) 65%,#cfe6df); }
+  .mast h1 { font-size:clamp(2rem,6vw,3.4rem); margin:0.8rem 0 0; color:#f4f8f6; max-width:18ch; }
+  .mast .lede { font-family:var(--serif); font-style:italic; font-size:clamp(1.1rem,2.6vw,1.35rem); color:#c6d6d0; max-width:40ch; margin:1.1rem 0 0; line-height:1.45; }
+  .metabar { display:flex; flex-wrap:wrap; gap:0.4rem 1.8rem; margin-top:clamp(1.8rem,4vw,2.4rem); padding-top:1.2rem; border-top:1px solid rgba(255,255,255,.12); font-family:var(--mono); font-size:0.72rem; letter-spacing:0.03em; color:#9fb3ac; }
+  .metabar b { color:#e2ede9; font-weight:500; }
+  .freechip { display:inline-block; margin-top:1.3rem; font-family:var(--mono); font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; color:#bfe6db; border:1px solid color-mix(in srgb,var(--accent) 50%,transparent); border-radius:20px; padding:0.3rem 0.8rem; }
+
+  main { padding-block:clamp(2.2rem,5vw,3.4rem); }
+  .intro p { font-size:1.14rem; color:var(--text-2); }
+  .intro .wrap { max-width:44rem; }
+
+  .finding { border-top:1px solid var(--line); padding-block:clamp(2rem,4.5vw,2.8rem); }
+  .fnum { font-family:var(--mono); font-size:0.74rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent-d); margin:0 0 0.5rem; }
+  .finding h2 { font-size:clamp(1.5rem,3.6vw,2rem); margin:0 0 0.9rem; }
+  .finding h2 .q { color:var(--muted-2); font-style:italic; font-weight:500; }
+
+  .figure { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:1.3rem 1.3rem 1rem; margin:0 0 1.4rem; }
+  .figure .chead { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; margin-bottom:0.5rem; }
+  .figure .chead h4 { font-family:var(--sans); font-size:0.92rem; font-weight:650; margin:0; color:var(--text); }
+  .figure .chead .src { font-family:var(--mono); font-size:0.66rem; color:var(--muted-2); }
+  .chartwrap { width:100%; overflow-x:auto; }
+  svg.chart { display:block; width:100%; min-width:500px; height:auto; }
+  .cx-lab,.cy-lab { font-family:var(--mono); font-size:10px; fill:var(--muted); }
+  .annot { font-family:var(--mono); font-size:10.5px; fill:var(--brick); font-weight:600; }
+  .annot-2 { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+
+  .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:1.4rem 0; }
+  .metric { background:var(--panel); padding:1rem 1.1rem; }
+  .metric .v { font-family:var(--mono); font-size:1.55rem; font-weight:600; letter-spacing:-0.02em; color:var(--text); font-variant-numeric:tabular-nums; line-height:1; }
+  .metric .v.bad { color:var(--brick); }
+  .metric .v.good { color:var(--accent-d); }
+  .metric .l { font-size:0.76rem; color:var(--muted); margin-top:0.45rem; line-height:1.3; }
+
+  .callout { background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--accent); padding:1.1rem 1.3rem; margin:1.4rem 0; border-radius:4px; }
+  .callout.good { border-left-color:var(--accent); background:color-mix(in srgb,var(--accent-w) 45%,var(--panel)); }
+  .callout.warn { border-left-color:var(--amber); background:color-mix(in srgb,var(--amber-w) 50%,var(--panel)); }
+  .callout .tag { font-family:var(--mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent-d); display:block; margin-bottom:0.35rem; }
+  .callout.warn .tag { color:var(--amber); }
+  .callout p:last-child { margin-bottom:0; }
+
+  ul.clean { list-style:none; padding:0; margin:1rem 0; }
+  ul.clean li { position:relative; padding-left:1.6rem; margin-bottom:0.65rem; }
+  ul.clean li::before { content:""; position:absolute; left:0; top:0.6em; width:0.6rem; height:0.6rem; border:2px solid var(--accent); border-radius:2px; }
+  ul.clean.tick li::before { border-radius:50%; }
+
+  .fixlist { display:grid; gap:0.75rem; margin:1.2rem 0; }
+  .fix { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:0.9rem 1.1rem; }
+  .fix h4 { font-family:var(--sans); font-size:0.98rem; margin:0 0 0.25rem; color:var(--text); }
+  .fix p { font-size:0.88rem; color:var(--text-2); margin:0; }
+  .fix .now { font-family:var(--mono); font-size:0.64rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-d); }
+
+  /* engagement */
+  .engage { border-top:1px solid var(--line); padding-block:clamp(2.2rem,5vw,3rem); }
+  .phasecard { border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:1.3rem 0; background:var(--panel); }
+  .phasecard .ptop { padding:1.1rem 1.3rem 0.9rem; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; }
+  .phasecard.p1 .ptop { background:var(--accent-w); }
+  .phasecard .ptag { font-family:var(--mono); font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-d); }
+  .phasecard h3 { font-size:1.25rem; margin:0.25rem 0 0; }
+  .phasecard .price { font-family:var(--mono); font-size:1.15rem; font-weight:600; color:var(--text); white-space:nowrap; }
+  .phasecard .price small { display:block; font-size:0.62rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; text-align:right; margin-top:0.15rem; }
+  .phasecard .pbody { padding:1.1rem 1.3rem; }
+  .phasecard .pbody p { font-size:0.92rem; color:var(--text-2); }
+  .phasecard .pbody ul.clean li { font-size:0.9rem; }
+  .phasecard .out { font-family:var(--mono); font-size:0.74rem; color:var(--muted); border-top:1px dashed var(--line); padding-top:0.7rem; margin-top:0.9rem; }
+  .phasecard .out b { color:var(--accent-d); font-weight:600; }
+
+  .provisional { display:inline-block; font-family:var(--mono); font-size:0.6rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--amber); border:1px dashed var(--amber); border-radius:3px; padding:0.1rem 0.4rem; vertical-align:middle; margin-left:0.5rem; }
+
+  .stefan { font-family:var(--serif); font-style:italic; font-size:1.08rem; color:var(--text-2); border-left:2px solid var(--accent); padding-left:1rem; margin:1.4rem 0; }
+
+  footer { background:var(--ink); color:#b9c9c3; border-top:1px solid var(--line); margin-top:1rem; }
+  footer .wrap { padding-block:2.4rem; max-width:44rem; }
+  footer .eyebrow { color:color-mix(in srgb,var(--accent) 60%,#cfe6df); }
+  footer h3 { color:#f0f6f3; font-size:1.5rem; margin:0.6rem 0 0.6rem; }
+  footer p { color:#aebeb8; font-size:0.95rem; }
+  footer .sig { font-family:var(--mono); font-size:0.74rem; color:#8ea39c; margin-top:1.2rem; }
+
+  .toggle { position:fixed; top:0.8rem; right:0.8rem; z-index:50; font-family:var(--mono); font-size:0.66rem; letter-spacing:0.08em; text-transform:uppercase; background:color-mix(in srgb,var(--panel) 86%,transparent); color:var(--muted); border:1px solid var(--line); border-radius:20px; padding:0.35rem 0.7rem; cursor:pointer; backdrop-filter:blur(6px); }
+  .toggle:hover { color:var(--text); border-color:var(--accent); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal { opacity:0; transform:translateY(9px); animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { to { opacity:1; transform:none; } }
+    svg.chart .draw { stroke-dasharray:1600; stroke-dashoffset:1600; animation:dash 1.8s ease-out .3s forwards; }
+    @keyframes dash { to { stroke-dashoffset:0; } }
+  }
+</style>
+
+<button class="toggle" id="themeToggle" aria-label="Toggle colour theme">◐ Theme</button>
+
+<header class="mast">
+  <div class="wrap reveal">
+    <p class="eyebrow">A working plan · prepared for Neale and Amy</p>
+    <h1>SA Business Coaches Search and LinkedIn Plan</h1>
+    <div class="metabar">
+      <span>heynow.io</span>
+      <span>August 2026</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="intro reveal">
+    <div class="wrap">
+      <p>Two problems, one plan. You have slipped off Google and AI search, and your LinkedIn is winning connections but not turning them into meetings. This covers both. <strong>Part one</strong> is what we found on your website and how we would get you visible again. <strong>Part two</strong> is the LinkedIn campaigns we mapped on our call and how we would run them to turn connections into conversations.</p>
+    </div>
+  </section>
+
+  <section class="finding" style="padding-bottom:0;">
+    <div class="wrap">
+      <p class="fnum" style="letter-spacing:0.16em;">Part one · Search &amp; AI visibility</p>
+    </div>
+  </section>
+
+  <!-- 01 -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum">Finding 01</p>
+      <h2>The collapse is real, and it lines up with your lead drought.</h2>
+      <div class="figure reveal">
+        <div class="chead">
+          <h4>Your estimated Google traffic, month by month</h4>
+          <span class="src">SOURCE: UBERSUGGEST · AUG 2024 → JUL 2026</span>
+        </div>
+        <div class="chartwrap">
+          <svg class="chart" id="trafficChart" viewBox="0 0 820 280" role="img" aria-label="Line chart: organic traffic falls from about 970 visits per month in late 2024 to about 84 by mid 2026"></svg>
+        </div>
+      </div>
+      <div class="metrics reveal">
+        <div class="metric"><div class="v bad">−91%</div><div class="l">Drop in Google traffic from the late-2024 peak to now</div></div>
+        <div class="metric"><div class="v bad">7 → 0</div><div class="l">Page-one (top-3) rankings, late 2024 vs 2026</div></div>
+        <div class="metric"><div class="v bad">~40%</div><div class="l">Of the pages Google is asked to index are auto-generated listing pages, many duplicating each other</div></div>
+      </div>
+      <p>A market doesn't quietly fall from seventy leads a month to one. But a website's visibility can, and yours did, across exactly the period the site was being rebuilt. The lead drought and the traffic drought are the same event, seen from two angles.</p>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum">Finding 02</p>
+      <h2>The good news first: this is recoverable.</h2>
+      <p>When a website move goes wrong, the damage is usually permanent: pages deleted, links broken, addresses changed with no forwarding. I checked for all of that. It didn't happen here.</p>
+      <div class="callout good reveal">
+        <span class="tag">What was done right</span>
+        <ul class="clean tick" style="margin:0;">
+          <li>Your important page addresses <strong>forward correctly</strong> to the new ones, so the credit you'd built with Google is still attached. (A handful of older links now dead-end, an easy tidy-up covered below.)</li>
+          <li>Your content is <strong>all still there</strong>: around 200 articles built up over the years, plus the links other sites have pointed at you.</li>
+          <li>Your <strong>AI-crawler settings are already open</strong>, so ChatGPT, Google's AI and others are allowed to read the site.</li>
+        </ul>
+      </div>
+      <p>In other words, we're <strong>reviving a site that lost its ranking</strong>, not rebuilding one that was destroyed. It's a far shorter, cheaper road. The goal is the qualified visibility that brings buyers, not a vanity traffic number.</p>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum">Finding 03</p>
+      <h2>So what pulled you down? <span class="q">Part of it is visible; the rest your own data will settle.</span></h2>
+      <p>Some of it is visible from the outside. Over the years the site built up very little authority with Google, and the rebuild left it cluttered. Google is currently asked to index around <strong>500 pages</strong>, but roughly <strong>40% of those are listing pages the site generates automatically</strong>, and many are near-identical copies of one another. On top of that, the move left a run of articles living at two addresses at once and a batch of older links now leading nowhere. Your actual articles are substantial, so this isn't a writing problem; it's structural clutter that blurs what the site is about and spreads thin authority across pages nobody needs to see.</p>
+      <p>But the precise trigger of the drop, which pages lost what and when, lives in your <strong>Google Search Console</strong>, and almost nobody ever opens it. Connecting it and reading it is the very first thing we would do, so month one replaces guesswork with the actual answer rather than a theory.</p>
+      <div class="callout reveal">
+        <span class="tag">The fix, in one line</span>
+        <p>Read the real data first, then trim the duplicate listing pages back to the few that matter, merge the articles that ended up duplicated, fix the links that lead nowhere, and give the site one clear focus again. Unglamorous, entirely doable, and a real lever for getting rankings back.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum">Finding 04</p>
+      <h2>Your strongest story is completely invisible online.</h2>
+      <p>You mentioned that <strong>40% of leadership transitions fail</strong>, and that coaching someone <em>through</em> a transition is a bigger, less-understood market than “executive coaching.” Yet <strong>no page on your site tells that story</strong>. The word surfaces only in passing on a few coach profiles, never as a dedicated, evidence-led case you own.</p>
+      <p>It matters because of the second problem, not coming up on AI. When an HR director asks ChatGPT or Google's AI <em>“why do newly promoted executives fail, and what helps?”</em>, something gets quoted back, and right now it's never you. Almost nobody in South Africa has published a proper, evidence-led answer, and you hold something competitors don't: <strong>your own results data from real transitions</strong>. Published well, that makes you the source the AI quotes, in a category before it's crowded.</p>
+      <div class="callout reveal">
+        <span class="tag">Why this is yours to take</span>
+        <p>“Executive coaching in South Africa” is genuinely searched and winnable, and you rank for none of it today. “Transition coaching” is barely searched, which is exactly why it's an <em>AI-answer</em> play, not a Google-rankings one. Different game, and one you're uniquely placed to win.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum">Finding 05</p>
+      <h2>Two quick fixes worth making now.</h2>
+      <p>A couple of small leaks worth closing:</p>
+      <div class="fixlist reveal">
+        <div class="fix">
+          <p class="now">Fix today</p>
+          <h4>Your automated emails reply to a dead address</h4>
+          <p>The nurture emails send from <span style="font-family:var(--mono);font-size:.85em">neale@sabusiness<b>s</b>scoaches.co.za</span>, a stray extra “s”. Anyone who replies to Neale is writing into a void.</p>
+        </div>
+        <div class="fix">
+          <p class="now">Fix soon</p>
+          <h4>The training emails still sell a cancelled intake</h4>
+          <p>New sign-ups are auto-told the course runs “6 Aug to 9 Oct 2026”, the intake that was cancelled and refunded. The automation is promising a course that isn't running.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- what it means -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum">What this adds up to</p>
+      <h2>A strong business with a fixable visibility problem.</h2>
+      <p>Your market is small and high-value: few people search these terms, but a single corporate engagement is worth R60,000–100,000. So this was never about chasing thousands of clicks. It's about being <strong>present and quotable</strong> for the handful of searches and AI questions your buyers actually ask, where recovering a few rankings and becoming the cited source on transitions pays for the work many times over. The foundations are intact. The story is world-class. It just needs to be visible.</p>
+    </div>
+  </section>
+
+  <!-- PART TWO · LinkedIn -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum" style="letter-spacing:0.16em;">Part two · LinkedIn outreach</p>
+      <h2>Six LinkedIn campaigns, warmest first.</h2>
+      <p>The campaigns from our call, in the order we would run them. The first two need no new assets, only a system to work them.</p>
+      <div class="fixlist reveal">
+        <div class="fix"><p class="now">Run first</p><h4>Lapsed champions</h4><p>The HR and L&amp;D people from Dentsu, BAT, Komatsu and Primedia are now at other companies. They know your work and have bought before. The warmest list you have, and it needs no new assets.</p></div>
+        <div class="fix"><p class="now">Run first</p><h4>Multi-thread live accounts</h4><p>Build four or five relationships inside each active account (Clarins, Eurolux, the JSE client), including commenting on and engaging with their posts, not only messaging, so one person leaving is a setback rather than a lost account. This directly fixes the churn Neale named.</p></div>
+        <div class="fix"><p class="now">Early test · month 1–2</p><h4>Partnerships</h4><p>Leadership consultancies, OD and search firms who do not deliver coaching themselves. A partnership conversation gets accepted where a sales pitch does not, which is exactly why it is worth testing early, and your 10% referral programme already exists and is funded.</p></div>
+        <div class="fix"><p class="now">Flagship</p><h4>Transition trigger</h4><p>People newly in a leadership seat, their new manager, and the HR lead behind the move. Lead with the 40% statistic, not a coaching pitch.</p></div>
+        <div class="fix"><p class="now">Month 2</p><h4>Clarins lookalikes</h4><p>Comparable French-owned and FMCG businesses, approached with the Clarins testimonial. Plus one named introduction at a time from Stephanie Foucher's network.</p></div>
+        <div class="fix"><p class="now">Month 2–3</p><h4>Eurolux lookalikes</h4><p>Recently acquired companies with a new professional CEO installed over a founder-run business. A clear, screenable trigger.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LinkedIn fix -->
+  <section class="finding">
+    <div class="wrap">
+      <p class="fnum">The fix</p>
+      <h2>The connections are landing. The follow-up is where they go cold.</h2>
+      <p>The leak is not at the top: connections get accepted. It is what happens next. The current post-accept message sends the compliment, the company blurb, the PDF and the logo all at once, and gets under 5% back, and then there is no follow-up at all, so good connections simply go quiet. Fixing that, a lighter first touch and a proper follow-up system so nobody promising slips away, is where most of the gain is, and it is the least glamorous and most reliable part of the work.</p>
+      <div class="callout reveal">
+        <span class="tag">How we would split it</span>
+        <p>We build the target lists and write all the messaging. Amy sends, and the moment anyone replies she owns the conversation and the booking. You never write from a blank page, and we never touch your replies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- engagement -->
+  <section class="engage">
+    <div class="wrap">
+      <p class="fnum">How we'd work together</p>
+      <h2 style="font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 1rem;">A 90-day sprint. No contract, just a fair shot to show results.</h2>
+      <p><strong>R15,000 a month, paid upfront.</strong> No lock-in and no long contract: we bill month to month. What I do ask is a <strong>90-day run</strong>, three months, because search visibility and warm relationships compound over weeks, not days, and a single month is not a fair test of either. And if it is not working, you will have heard it plainly from me long before day 90.</p>
+      <p class="stefan">On the website, I'd take it on <em>end to end, so it is genuinely off your plate</em>. Hand over access once and we handle the technical work and the content. On LinkedIn, we build the lists and write the messaging, and Amy stays in control of the sending and every reply.</p>
+
+      <div class="phasecard p1 reveal">
+        <div class="ptop">
+          <div>
+            <div class="ptag">Month 1 · foundation</div>
+            <h3>Recovery &amp; Foundation</h3>
+          </div>
+          <div class="price">R15,000<small>paid upfront</small></div>
+        </div>
+        <div class="pbody">
+          <p>One month of focused work to stop the bleeding and lay the groundwork, most of it executed, not just recommended.</p>
+          <ul class="clean">
+            <li><strong>Measurement &amp; diagnosis.</strong> You already have Google Analytics and Search Console installed, plus a tangle of three Tag Manager setups from past work. I take proper access, straighten it out, pinpoint exactly which pages lost ground, and rule out any Google penalty, so decisions run on real data.</li>
+            <li><strong>AI-visibility baseline.</strong> Record what ChatGPT, Perplexity and Google's AI say today when your buyers ask about executive and transition coaching, the line we measure against.</li>
+            <li><strong>Recovery work.</strong> Guided by the Search Console data, I trim the duplicate auto-generated listing pages, merge the articles that ended up at two addresses, fix the older links now leading nowhere, and tighten weak titles and on-page tags, working directly in the site.</li>
+            <li><strong>Clean, professional addresses.</strong> Your key pages currently sit at URLs like <span style="font-family:var(--mono);font-size:.85em">/coach-training-2/</span> and <span style="font-family:var(--mono);font-size:.85em">/corporate-coaching-2/</span>, leftover tags from the rebuild that look unfinished to a visitor and blur things for Google. I give every page a clean, readable address that matches what it is, and redirect the old ones so nothing breaks.</li>
+            <li><strong>Your corporate page rebuilt</strong> around one clear purpose, on a clean address, with the copy written for you, aimed squarely at "executive coaching in South Africa."</li>
+            <li><strong>A first batch of high-intent landing pages.</strong> Instead of chasing broad traffic, I build a small set of focused pages, each answering one exact search a buyer makes: <em>executive coaching rates in South Africa</em>, <em>transition coaching</em>, and <em>coaching for newly promoted managers</em>. Almost nobody in the country competes for these, so they can rank quickly, and everyone who lands on one is a real prospect.</li>
+            <li><strong>Your first transition-coaching article</strong>: a proper, evidence-led piece built on the 40% angle and your own data, designed to be quoted by AI and to rank.</li>
+            <li><strong>Your first LinkedIn campaign, ready to run.</strong> The warmest target list, your lapsed champions, and the message templates to go with it, so Amy can start opening conversations while the search work takes hold.</li>
+            <li><strong>A content plan for the quarter ahead</strong>, plus the small funnel fixes above.</li>
+          </ul>
+          <div class="out">YOU GET: <b>a working measurement setup, clean URLs, your rebuilt corporate page, a first set of buyer-focused landing pages, your first live transition asset, and your first LinkedIn campaign in Amy's hands.</b> We review it together at the end.</div>
+        </div>
+      </div>
+
+      <div class="phasecard reveal">
+        <div class="ptop">
+          <div>
+            <div class="ptag">Months 2 &amp; 3 · the engine</div>
+            <h3>The engine: search and LinkedIn</h3>
+          </div>
+          <div class="price">R15,000<small>per month</small></div>
+        </div>
+        <div class="pbody">
+          <p>Months two and three, where the work compounds. Each month, one well-researched flagship piece that does <strong>three jobs from a single build</strong>: it earns you search and AI visibility, it goes out as a <strong>monthly newsletter to your existing contacts</strong> (that CRM full of past clients and trainees, kept warm instead of idle), and it becomes Amy's LinkedIn posts. Alongside it, a fresh target list and ready-to-send message templates for the next priority campaign, so Amy always has warm, well-chosen people to reach and the words to reach them. Plus visibility and reply-rate tracking, and a plain-English report.</p>
+          <div class="out">REVIEWED EVERY 90 DAYS. <b>The measure: recovered rankings, AI citations, and corporate enquiries from search and LinkedIn together.</b> And I'll tell you straight if it isn't working.</div>
+        </div>
+      </div>
+
+      <div class="callout reveal">
+        <span class="tag">To begin, a short list once we start</span>
+        <p>For the website: admin access (WordPress) and your Google accounts (Analytics &amp; Search Console), handed over once. For LinkedIn: a quick confirmation of which profile your connections sit under, and the lists Amy offered, past trainees, current and former accounts, and testimonials. I'd also want the Clarins testimonial with permission to use it, and, the real gold, any outcome data you have from past transition coaching. That last one is what makes the AI-visibility work impossible for competitors to copy.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="eyebrow">SA Business Coaches · Search and LinkedIn plan</p>
+    <h3>Happy to talk it through.</h3>
+    <p>If this makes sense, I'm ready to start with the first month: the search foundation and your first LinkedIn campaign. Either way, I'm glad to walk you both through any of it on a short call.</p>
+    <p class="sig">Danny Schaffer · heynow.io · August 2026</p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var root=document.documentElement, btn=document.getElementById('themeToggle');
+    btn.addEventListener('click',function(){
+      var cur=root.getAttribute('data-theme');
+      if(!cur) cur=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+      root.setAttribute('data-theme',cur==='dark'?'light':'dark');
+    });
+  })();
+
+  (function(){
+    var data=[["Aug'24",674],["Sep",820],["Oct",972],["Nov",951],["Dec",717],["Jan'25",229],["Feb",441],["Mar",440],["Apr",329],["May",329],["Jun",771],["Jul",809],["Aug",300],["Sep",260],["Oct",295],["Nov",526],["Dec",528],["Jan'26",121],["Feb",363],["Mar",501],["Apr",498],["May",283],["Jun",74],["Jul",84]];
+    var svg=document.getElementById('trafficChart'); if(!svg) return;
+    var W=820,H=280,padL=40,padR=16,padT=22,padB=34,maxV=1000,n=data.length,iw=W-padL-padR,ih=H-padT-padB;
+    var xs=function(i){return padL+iw*i/(n-1);}, ys=function(v){return padT+ih*(1-v/maxV);};
+    var ns='http://www.w3.org/2000/svg';
+    function el(t,a){var e=document.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+    [0,250,500,750,1000].forEach(function(v){
+      svg.appendChild(el('line',{x1:padL,y1:ys(v),x2:W-padR,y2:ys(v),stroke:'var(--line)','stroke-width':1}));
+      var t=el('text',{x:padL-8,y:ys(v)+3,'text-anchor':'end',class:'cy-lab'});t.textContent=v;svg.appendChild(t);
+    });
+    var d='';data.forEach(function(pt,i){d+=(i?'L':'M')+xs(i).toFixed(1)+' '+ys(pt[1]).toFixed(1)+' ';});
+    var area=d+'L'+xs(n-1).toFixed(1)+' '+ys(0)+' L'+xs(0).toFixed(1)+' '+ys(0)+' Z';
+    var defs=el('defs',{}),grad=el('linearGradient',{id:'g',x1:0,y1:0,x2:0,y2:1});
+    grad.appendChild(el('stop',{offset:'0%','stop-color':'var(--accent)','stop-opacity':.22}));
+    grad.appendChild(el('stop',{offset:'100%','stop-color':'var(--accent)','stop-opacity':0}));
+    defs.appendChild(grad);svg.appendChild(defs);
+    svg.appendChild(el('path',{d:area,fill:'url(#g)'}));
+    svg.appendChild(el('path',{d:d,fill:'none',stroke:'var(--accent)','stroke-width':2.5,'stroke-linejoin':'round','stroke-linecap':'round',class:'draw'}));
+    data.forEach(function(pt,i){ if(i%3===0||i===n-1){var t=el('text',{x:xs(i),y:H-padB+16,'text-anchor':'middle',class:'cx-lab'});t.textContent=pt[0];svg.appendChild(t);} });
+    var pk=2;svg.appendChild(el('circle',{cx:xs(pk),cy:ys(data[pk][1]),r:3.5,fill:'var(--accent)'}));
+    var a1=el('text',{x:xs(pk)+6,y:ys(data[pk][1])-8,class:'annot-2'});a1.textContent='peak ~970';svg.appendChild(a1);
+    var tr=22;svg.appendChild(el('circle',{cx:xs(tr),cy:ys(data[tr][1]),r:3.5,fill:'var(--brick)'}));
+    var a2=el('text',{x:xs(tr)-4,y:ys(data[tr][1])-10,'text-anchor':'end',class:'annot'});a2.textContent='↓ 84';svg.appendChild(a2);
+  })();
+</script>
+</body>
+</html>
